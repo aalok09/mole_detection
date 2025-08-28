@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6">About Mole Detection</h2>
+    <p class="text-lg text-gray-600 leading-relaxed mb-6">
+        This project is built to assist in the early detection of skin moles.  
+        Our goal is to make technology accessible for health awareness.  
+        You can upload an image, and the system will try to detect the mole.
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white shadow-lg rounded-2xl p-6 hover:shadow-xl transition">
+            <h3 class="text-xl font-semibold text-blue-600 mb-2">Our Mission</h3>
+            <p class="text-gray-600">To empower individuals by providing a quick and easy way to analyze skin images with the help of technology.</p>
+        </div>
+
+        <div class="bg-white shadow-lg rounded-2xl p-6 hover:shadow-xl transition">
+            <h3 class="text-xl font-semibold text-green-600 mb-2">Our Vision</h3>
+            <p class="text-gray-600">Creating awareness about skin health and promoting early consultation with doctors when anomalies are detected.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

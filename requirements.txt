@@ -1,0 +1,9 @@
+Django==5.0
+opencv-python
+numpy
+tensorflow
+flask
+numpy
+pillow
+scikit-learn
+matplotlib
